@@ -1,0 +1,153 @@
+/* Page title */
+h2 {
+  margin-bottom: 20px;
+  color: #2c3e50;
+  font-weight: 600;
+}
+
+/* Table styling */
+.table {
+  width: 100%;
+  border-collapse: collapse;
+  background: #ffffff;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+/* Table header */
+.table thead {
+  background-color: #34495e;
+  color: #ffffff;
+}
+
+.table thead th {
+  padding: 14px 16px;
+  text-align: left;
+  font-size: 14px;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+/* Table body */
+.table tbody tr {
+  border-bottom: 1px solid #eaeaea;
+  transition: background-color 0.2s ease-in-out;
+}
+
+.table tbody tr:hover {
+  background-color: #f8f9fa;
+}
+
+.table tbody td {
+  padding: 14px 16px;
+  font-size: 14px;
+  color: #333;
+}
+
+/* Last row border fix */
+.table tbody tr:last-child {
+  border-bottom: none;
+}
+
+/* Status badge */
+.badge {
+  padding: 6px 12px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 600;
+  display: inline-block;
+  text-align: center;
+}
+
+/* Success status */
+.badge.success {
+  background-color: #2ecc71;
+  color: #ffffff;
+}
+
+/* Responsive table */
+@media (max-width: 768px) {
+  .table {
+    font-size: 13px;
+  }
+
+  .table thead {
+    display: none;
+  }
+
+  .table tbody tr {
+    display: block;
+    margin-bottom: 15px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+  }
+
+  .table tbody td {
+    display: flex;
+    justify-content: space-between;
+    padding: 10px 14px;
+  }
+
+  .table tbody td::before {
+    content: attr(data-label);
+    font-weight: 600;
+    color: #555;
+  }
+}
+.status {
+  padding: 5px 12px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.status.pending {
+  background: #fde68a;
+  color: #92400e;
+}
+
+.status.checked_in {
+  background: #bfdbfe;
+  color: #1e40af;
+}
+
+.status.checked_out,
+.status.delivered {
+  background: #dcfce7;
+  color: #166534;
+}
+
+.status.out_for_delivery {
+  background: #fde68a;
+  color: #92400e;
+}
+
+.action-btn {
+  padding: 6px 12px;
+  border-radius: 6px;
+  font-size: 12px;
+  border: none;
+  cursor: pointer;
+  color: white;
+}
+
+.action-btn.checkin {
+  background: #2563eb;
+}
+
+.action-btn.checkout {
+  background: #16a34a;
+}
+
+.action-btn.out {
+  background: #f59e0b;
+}
+
+.action-btn.delivered {
+  background: #22c55e;
+}
+
+.action-btn:hover {
+  opacity: 0.9;
+}

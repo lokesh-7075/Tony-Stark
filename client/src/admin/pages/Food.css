@@ -1,0 +1,188 @@
+/* =========================
+   Page Background
+========================= */
+body {
+  background-color: #e6f4ff; /* baby blue */
+}
+
+/* =========================
+   Page Title
+========================= */
+h2 {
+  margin-bottom: 20px;
+  font-size: 24px;
+  font-weight: 600;
+  color: #000000; /* black */
+}
+
+/* =========================
+   Card (Add Food Form)
+========================= */
+.card {
+  background: #ffffff;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 8px 18px rgba(0, 0, 0, 0.08);
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 15px;
+  margin-bottom: 25px;
+}
+
+.card input {
+  padding: 10px 12px;
+  border-radius: 6px;
+  border: 1px solid #cfd9e2;
+  font-size: 14px;
+  outline: none;
+  transition: border-color 0.2s ease;
+  color: #000000;
+}
+
+.card input::placeholder {
+  color: #555;
+}
+
+.card input:focus {
+  border-color: #3498db;
+}
+
+.card input[type="file"] {
+  grid-column: 1 / -1;
+}
+
+.card button {
+  grid-column: 1 / -1;
+  background: linear-gradient(135deg, #3498db, #6dd5fa);
+  color: #000000;
+  border: none;
+  padding: 12px;
+  font-size: 15px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.card button:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.15);
+}
+
+/* =========================
+   Divider
+========================= */
+hr {
+  margin: 30px 0;
+  border: none;
+  height: 1px;
+  background: #9ecfff;
+}
+
+/* =========================
+   Grid Layout
+========================= */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(230px, 1fr));
+  gap: 22px;
+}
+
+/* =========================
+   Food Item Card
+========================= */
+.item-card {
+  background: #ffffff;
+  text-align: center;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+  cursor: pointer;
+}
+
+.item-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 14px 28px rgba(0, 0, 0, 0.15);
+}
+
+.item-card img {
+  width: 100%;
+  border-radius: 10px;
+  margin-bottom: 12px;
+}
+
+.item-card h4 {
+  font-size: 16px;
+  font-weight: 600;
+  margin: 8px 0 4px;
+  color: #000000; /* black */
+}
+
+.item-card p {
+  font-size: 14px;
+  font-weight: 600;
+  color: #000000; /* black price */
+  margin-bottom: 8px;
+}
+
+/* =========================
+   Badges
+========================= */
+.badge {
+  padding: 6px 14px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 600;
+  display: inline-block;
+  margin-bottom: 12px;
+}
+
+.badge.success {
+  background-color: #2ecc71;
+  color: #ffffff;
+}
+
+.badge.danger {
+  background-color: #e74c3c;
+  color: #ffffff;
+}
+
+/* =========================
+   Toggle Button
+========================= */
+.item-card button {
+  background: #3498db;
+  color: #ffffff;
+  border: none;
+  padding: 8px 14px;
+  border-radius: 20px;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.2s ease, transform 0.2s ease;
+}
+
+.item-card button:hover {
+  background-color: #2980b9;
+  transform: translateY(-1px);
+}
+
+/* =========================
+   Loading / Empty State
+========================= */
+p {
+  color: #000000;
+  font-size: 14px;
+  margin: 10px 0;
+}
+
+/* =========================
+   Responsive Design
+========================= */
+@media (max-width: 768px) {
+  .card {
+    grid-template-columns: 1fr;
+  }
+
+  .grid {
+    grid-template-columns: 1fr;
+  }
+}

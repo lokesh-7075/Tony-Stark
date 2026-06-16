@@ -1,0 +1,155 @@
+/* ===============================
+   ADMIN NAVBAR
+================================ */
+.admin-navbar {
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+
+  height: 70px;
+  padding: 0 40px;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  background: linear-gradient(
+    135deg,
+    #0f0f1a,
+    #1b1b2f
+  );
+
+  box-shadow: 0 10px 35px rgba(0, 0, 0, 0.4);
+}
+
+/* ===============================
+   LEFT MENU
+================================ */
+.admin-nav-left {
+  display: flex;
+  align-items: center;
+  gap: 26px;
+}
+
+/* ===============================
+   LINKS
+================================ */
+.admin-nav-left a {
+  position: relative;
+  text-decoration: none;
+
+  color: #cfd3ff;
+  font-size: 0.9rem;
+  font-weight: 600;
+  letter-spacing: 0.6px;
+
+  padding: 6px 4px;
+  transition: all 0.35s ease;
+}
+
+/* ===============================
+   UNDERLINE GLOW
+================================ */
+.admin-nav-left a::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -8px;
+
+  width: 0%;
+  height: 3px;
+  border-radius: 12px;
+
+  background: linear-gradient(
+    90deg,
+    #ff7ad9,
+    #ff3d81
+  );
+
+  transition: width 0.35s ease;
+}
+
+/* ===============================
+   HOVER
+================================ */
+.admin-nav-left a:hover {
+  color: #ff7ad9;
+  text-shadow: 0 0 12px rgba(255, 122, 217, 0.7);
+}
+
+.admin-nav-left a:hover::after {
+  width: 100%;
+}
+
+/* ===============================
+   ACTIVE PAGE (🔥 BLOW EFFECT)
+================================ */
+.admin-nav-left a.active {
+  color: #ff7ad9;
+  text-shadow:
+    0 0 8px rgba(255, 122, 217, 0.9),
+    0 0 18px rgba(255, 61, 129, 0.7);
+}
+
+.admin-nav-left a.active::after {
+  width: 100%;
+}
+
+/* ===============================
+   RIGHT SIDE
+================================ */
+.admin-nav-right {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+}
+
+.admin-user {
+  font-size: 0.85rem;
+  color: #cbd5f5;
+  opacity: 0.85;
+}
+
+/* ===============================
+   LOGOUT BUTTON
+================================ */
+.admin-logout-btn {
+  border: none;
+  padding: 7px 16px;
+  border-radius: 22px;
+
+  font-size: 0.8rem;
+  font-weight: 700;
+  cursor: pointer;
+
+  color: #fff;
+  background: linear-gradient(
+    135deg,
+    #ff7ad9,
+    #ff3d81
+  );
+
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.admin-logout-btn:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 10px 25px rgba(255, 61, 129, 0.5);
+}
+
+/* ===============================
+   RESPONSIVE
+================================ */
+@media (max-width: 768px) {
+  .admin-navbar {
+    padding: 0 20px;
+  }
+
+  .admin-nav-left {
+    gap: 18px;
+  }
+
+  .admin-user {
+    display: none;
+  }
+}

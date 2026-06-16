@@ -1,0 +1,94 @@
+/* =========================
+   Admin Layout Wrapper
+========================= */
+.admin-layout {
+  display: flex;
+  min-height: 100vh;
+  background-color: #f4f7fb;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* =========================
+   Sidebar
+========================= */
+.sidebar {
+  width: 240px;
+  background: linear-gradient(180deg, #2c3e50, #1a252f);
+  color: #ffffff;
+  position: fixed;
+  top: 0;
+  left: 0;
+  height: 100vh;
+  overflow-y: auto;
+  box-shadow: 4px 0 12px rgba(0, 0, 0, 0.25);
+  z-index: 100;
+}
+
+/* =========================
+   Main Content Area
+========================= */
+.admin-content {
+  flex: 1;
+  margin-left: 240px;
+  display: flex;
+  flex-direction: column;
+  background-color: #f9fbfd;
+  min-height: 100vh;
+}
+
+/* =========================
+   Navbar Space
+========================= */
+.admin-content > :first-child {
+  position: sticky;
+  top: 0;
+  z-index: 90;
+}
+
+/* =========================
+   Page Content Spacing
+========================= */
+.admin-content > *:not(:first-child) {
+  padding: 20px 24px;
+}
+
+/* =========================
+   Scrollbar (Optional Polish)
+========================= */
+.sidebar::-webkit-scrollbar {
+  width: 6px;
+}
+
+.sidebar::-webkit-scrollbar-thumb {
+  background-color: rgba(255, 255, 255, 0.3);
+  border-radius: 4px;
+}
+
+/* =========================
+   Responsive Layout
+========================= */
+@media (max-width: 900px) {
+  .sidebar {
+    width: 200px;
+  }
+
+  .admin-content {
+    margin-left: 200px;
+  }
+}
+
+@media (max-width: 768px) {
+  .sidebar {
+    position: fixed;
+    transform: translateX(-100%);
+    transition: transform 0.3s ease;
+  }
+
+  .sidebar.open {
+    transform: translateX(0);
+  }
+
+  .admin-content {
+    margin-left: 0;
+  }
+}

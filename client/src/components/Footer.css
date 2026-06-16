@@ -1,0 +1,33 @@
+/* =========================
+   Footer Container
+========================= */
+.footer {
+  width: 100%;
+  padding: 10px 20px;
+  background-color: #f1f1f1;
+  color: #000000;
+  text-align: center;
+  border-top: 1px solid #dddddd;
+}
+
+/* =========================
+   Footer Text
+========================= */
+.footer p {
+  margin: 0;
+  font-size: 13px;
+  font-weight: 500;
+}
+
+/* =========================
+   Responsive
+========================= */
+@media (max-width: 768px) {
+  .footer {
+    padding: 8px 12px;
+  }
+
+  .footer p {
+    font-size: 12px;
+  }
+}

@@ -1,0 +1,231 @@
+/* =========================
+   Page Title
+========================= */
+h2 {
+  margin-bottom: 20px;
+  font-size: 24px;
+  font-weight: 600;
+  color: #2c3e50;
+}
+
+/* =========================
+   Card (Create Room Form)
+========================= */
+.card {
+  background: #ffffff;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.08);
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 15px;
+  margin-bottom: 25px;
+}
+
+.card input,
+.card select,
+.card textarea {
+  padding: 10px 12px;
+  border-radius: 6px;
+  border: 1px solid #dcdcdc;
+  font-size: 14px;
+  outline: none;
+  transition: border-color 0.2s ease;
+}
+
+.card textarea {
+  grid-column: 1 / -1;
+  resize: vertical;
+  min-height: 90px;
+}
+
+.card input:focus,
+.card select:focus,
+.card textarea:focus {
+  border-color: #3498db;
+}
+
+.card input[type="file"] {
+  grid-column: 1 / -1;
+}
+
+.card button {
+  grid-column: 1 / -1;
+  background: linear-gradient(135deg, #3498db, #2ecc71);
+  color: #ffffff;
+  border: none;
+  padding: 12px;
+  font-size: 15px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.card button:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.15);
+}
+
+/* =========================
+   Divider
+========================= */
+hr {
+  margin: 30px 0;
+  border: none;
+  height: 1px;
+  background: #02263b;
+}
+
+/* =========================
+   Table Styling
+========================= */
+.table {
+  width: 100%;
+  border-collapse: collapse;
+  background: #7e0909;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.06);
+}
+
+/* ✅ FIX: Heading row background + BLACK text */
+.table thead {
+  background: #e6e6e6;
+}
+
+.table thead th {
+  color: #000000 !important;
+  font-weight: 700;
+  background: none !important; /* removes blue highlight */
+  box-shadow: none !important;
+  text-transform: uppercase;
+}
+
+/* =========================
+   Cells
+========================= */
+.table th,
+.table td {
+  padding: 14px 16px;
+  text-align: left;
+  font-size: 14px;
+}
+
+.table tbody tr {
+  border-bottom: 1px solid #eeeeee;
+  transition: background-color 0.2s ease;
+}
+
+.table tbody tr:hover {
+  background-color: #f9fbfd;
+}
+
+.table tbody tr:last-child {
+  border-bottom: none;
+}
+
+/* =========================
+   Room Image
+========================= */
+.table img {
+  border-radius: 6px;
+  object-fit: cover;
+  height: 45px;
+  width: 60px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.15);
+}
+
+/* =========================
+   Badges
+========================= */
+.badge {
+  padding: 6px 12px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 600;
+  display: inline-block;
+  min-width: 80px;
+  text-align: center;
+}
+
+.badge.success {
+  background-color: #49053f;
+  color: #ffffff;
+}
+
+.badge.danger {
+  background-color: #e74c3c;
+  color: #ffffff;
+}
+
+/* =========================
+   Action Buttons
+========================= */
+.table td button {
+  padding: 6px 10px;
+  font-size: 12px;
+  border-radius: 6px;
+  border: none;
+  cursor: pointer;
+  margin-right: 6px;
+  font-weight: 600;
+  transition: opacity 0.2s ease, transform 0.2s ease;
+}
+
+.table td button:first-child {
+  background-color: #f1c40f;
+  color: #2c3e50;
+}
+
+.table td button:last-child {
+  background-color: #e74c3c;
+  color: #ffffff;
+}
+
+.table td button:hover {
+  opacity: 0.85;
+  transform: translateY(-1px);
+}
+
+/* =========================
+   Loading / Empty State
+========================= */
+p {
+  color: #666;
+  font-size: 14px;
+  margin: 10px 0;
+}
+
+/* =========================
+   Responsive Design
+========================= */
+@media (max-width: 900px) {
+  .card {
+    grid-template-columns: 1fr;
+  }
+
+  .table thead {
+    display: none;
+  }
+
+  .table tbody tr {
+    display: block;
+    margin-bottom: 15px;
+    border: 1px solid #471313;
+    border-radius: 10px;
+    padding: 10px;
+  }
+
+  .table tbody td {
+    display: flex;
+    justify-content: space-between;
+    padding: 8px 10px;
+  }
+
+  .table tbody td::before {
+    content: attr(data-label);
+    font-weight: 600;
+    color: #000000;
+  }
+}
